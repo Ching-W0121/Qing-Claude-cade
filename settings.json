@@ -1,0 +1,17 @@
+{
+  "env": {
+    "ANTHROPIC_AUTH_TOKEN": "sk-cp-GayXxhFGhZ-y1b5JD7HwkYOjFdeEj1k6XajiEsF5rCZhgaSRfJUKYgcP0N_hvbgM5uJ_2pwpUca_nJJjS5_vFxNJRVhLUN7viCJIgjwuIN048NHikzdld_Y",
+    "ANTHROPIC_BASE_URL": "https://api.minimaxi.com/anthropic",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "MiniMax-M2.7",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "MiniMax-M2.7",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "MiniMax-M2.7",
+    "ANTHROPIC_MODEL": "MiniMax-M2.7",
+    "API_TIMEOUT_MS": "3000000",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
+  },
+  "includeCoAuthoredBy": false,
+  "enabledPlugins": {
+    "superpowers@superpowers-dev": true
+  },
+  "skipDangerousModePermissionPrompt": true
+}
